@@ -11,7 +11,7 @@ export default function Home() {
       <div className="wrap">
         <p className="place">San Jose del Monte, Bulacan</p>
         <h1>{COMPANY}</h1>
-        <p className="lead">We publish Rewards Hub for shops and their members. The business is a sole proprietorship based in San Jose del Monte.</p>
+        <p className="lead">A startup IT company that builds software for small businesses.</p>
 
         <section className="block" aria-labelledby="products-heading">
           <h2 id="products-heading">Products</h2>
@@ -27,7 +27,7 @@ export default function Home() {
                   </svg>
                 </a>
               </div>
-              <p>A member app for shop points and stamp cards. A person creates an account, shows a membership code for the shop to scan, and redeems a perk at that shop. Points are shop rewards. They are not cash.</p>
+              <p>A rewards app for small businesses.</p>
               <a className="more" href={ACCOUNT_DELETION}>Delete a Rewards Hub account</a>
             </article>
           </div>
