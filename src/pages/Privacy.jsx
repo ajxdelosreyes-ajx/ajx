@@ -1,6 +1,5 @@
-import { Link } from "react-router-dom";
 import Page from "./Page.jsx";
-import { COMPANY, EMAIL, PHONE, WHATSAPP } from "../site.js";
+import { ACCOUNT_DELETION, COMPANY, EMAIL, PHONE, WHATSAPP } from "../site.js";
 
 export default function Privacy() {
   return (
@@ -33,7 +32,7 @@ export default function Privacy() {
       <p>We keep account data and the records tied to it while the account exists. When you delete the account, we delete the login and the personal records tied to it. Security logs that do not identify the deleted profile may be kept for up to 12 months. We may keep a record we are required to keep by law, such as a tax or accounting record a shop must retain, without using it to restore the deleted login.</p>
 
       <h2>Deletion and other requests</h2>
-      <p>You can ask us to delete your account without opening the app. The steps, what is removed, and what may remain are on the <Link to="/account-deletion">account deletion page</Link>. You can also email <a href={`mailto:${EMAIL}`}>{EMAIL}</a> to ask for a copy of the account data we hold, or to correct a name or email on the account.</p>
+      <p>You can ask us to delete your account without opening the app. The steps, what is removed, and what may remain are on the <a href={ACCOUNT_DELETION}>Rewards Hub account deletion page</a>. You can also email <a href={`mailto:${EMAIL}`}>{EMAIL}</a> to ask for a copy of the account data we hold, or to correct a name or email on the account.</p>
 
       <h2>Children</h2>
       <p>Rewards Hub is not directed at children under 13, and we do not knowingly create accounts for them. If you believe a child has given us personal information, email us and we will delete it.</p>

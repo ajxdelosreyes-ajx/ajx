@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { COMPANY, EMAIL, PHONE, WHATSAPP } from "../site.js";
+import { ACCOUNT_DELETION, COMPANY, EMAIL, PHONE, PRODUCT_HOME, WHATSAPP } from "../site.js";
 
 export default function Home() {
   useEffect(() => {
@@ -17,8 +17,18 @@ export default function Home() {
           <h2 id="products-heading">Products</h2>
           <div className="cards">
             <article className="card">
-              <h3>Rewards Hub</h3>
+              <div className="card-title">
+                <h3>Rewards Hub</h3>
+                <a className="icon-link" href={PRODUCT_HOME} aria-label="Open the Rewards Hub website">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M15 3h6v6" />
+                    <path d="M10 14 21 3" />
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  </svg>
+                </a>
+              </div>
               <p>A member app for shop points and stamp cards. A person creates an account, shows a membership code for the shop to scan, and redeems a perk at that shop. Points are shop rewards. They are not cash.</p>
+              <a className="more" href={ACCOUNT_DELETION}>Delete a Rewards Hub account</a>
             </article>
           </div>
         </section>

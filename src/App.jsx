@@ -1,6 +1,5 @@
 import { useEffect } from "react";
 import { Link, NavLink, Outlet, Route, Routes, useLocation } from "react-router-dom";
-import AccountDeletion from "./pages/AccountDeletion.jsx";
 import Home from "./pages/Home.jsx";
 import Privacy from "./pages/Privacy.jsx";
 import Support from "./pages/Support.jsx";
@@ -43,7 +42,6 @@ function Shell() {
           <span>{COMPANY}</span>
           <nav aria-label="Legal">
             <Link to="/privacy">Privacy</Link>
-            <Link to="/account-deletion">Delete account</Link>
             <Link to="/terms">Terms</Link>
           </nav>
         </div>
@@ -58,7 +56,6 @@ export default function App() {
       <Route element={<Shell />}>
         <Route index element={<Home />} />
         <Route path="privacy" element={<Privacy />} />
-        <Route path="account-deletion" element={<AccountDeletion />} />
         <Route path="support" element={<Support />} />
         <Route path="terms" element={<Terms />} />
       </Route>

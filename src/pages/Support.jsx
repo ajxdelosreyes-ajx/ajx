@@ -1,6 +1,5 @@
-import { Link } from "react-router-dom";
 import Page from "./Page.jsx";
-import { COMPANY, EMAIL, PHONE, SUPPORT_MAIL, WHATSAPP } from "../site.js";
+import { ACCOUNT_DELETION, COMPANY, EMAIL, PHONE, SUPPORT_MAIL, WHATSAPP } from "../site.js";
 
 export default function Support() {
   return (
@@ -14,13 +13,13 @@ export default function Support() {
       <ul>
         <li>The app name, Rewards Hub.</li>
         <li>Android version and a short description of what happened.</li>
-        <li>Whether you need a password reset, a data question, or <Link to="/account-deletion">account deletion</Link>.</li>
+        <li>Whether you need a password reset, a data question, or <a href={ACCOUNT_DELETION}>Rewards Hub account deletion</a>.</li>
       </ul>
 
       <div className="actions">
         <a className="button" href={SUPPORT_MAIL}>Email support</a>
         <a className="button quiet" href={WHATSAPP} target="_blank" rel="noopener noreferrer">WhatsApp {PHONE}</a>
-        <Link className="button quiet" to="/account-deletion">Delete an account</Link>
+        <a className="button quiet" href={ACCOUNT_DELETION}>Delete a Rewards Hub account</a>
       </div>
 
       <div className="note">

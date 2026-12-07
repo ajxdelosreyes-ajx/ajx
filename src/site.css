@@ -9,8 +9,9 @@
   --wash: #e7f2f5;
   --danger: #7a332c;
   --danger-wash: #f8eeec;
-  --display: "Sora", sans-serif;
-  --sans: "Figtree", sans-serif;
+  --display: "Plus Jakarta Sans", sans-serif;
+  --sans: "Plus Jakarta Sans", sans-serif;
+  --radius: 14px;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
@@ -197,21 +198,47 @@ a {
 .card {
   background: var(--paper);
   border: 1px solid var(--line);
-  padding: 1.1rem 1.15rem 1.2rem;
+  border-radius: var(--radius);
+  padding: 1.15rem 1.2rem 1.25rem;
   min-width: 0;
 }
 
+.card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.4rem;
+}
+
 .card h3 {
-  margin: 0 0 0.4rem;
+  margin: 0;
   font-size: 1rem;
   font-family: var(--display);
   font-weight: 600;
+}
+
+.icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: 0 0 auto;
+  color: var(--signal-deep);
+  text-decoration: none;
 }
 
 .card p,
 .card address {
   margin: 0;
   color: var(--ink);
+}
+
+.more {
+  display: inline-block;
+  margin-top: 0.8rem;
+  font-weight: 600;
 }
 
 .card address {
@@ -237,6 +264,7 @@ code {
   font-family: "IBM Plex Mono", ui-monospace, monospace;
   font-size: 0.86em;
   background: var(--wash);
+  border-radius: 6px;
   padding: 0.05em 0.3em;
   overflow-wrap: anywhere;
 }
@@ -245,7 +273,7 @@ code {
   margin-top: 1.25rem;
   padding: 0.9rem 1rem;
   background: var(--wash);
-  border-left: 3px solid var(--signal);
+  border-radius: var(--radius);
 }
 
 .note p {
@@ -254,7 +282,6 @@ code {
 
 .warn {
   background: var(--danger-wash);
-  border-left-color: var(--danger);
 }
 
 ol.steps {
@@ -286,6 +313,7 @@ ol.steps li + li {
   color: #f7fbfc;
   text-decoration: none;
   font-weight: 600;
+  border-radius: 10px;
   overflow-wrap: anywhere;
   transition: transform 160ms var(--ease-out), background-color 160ms ease;
 }

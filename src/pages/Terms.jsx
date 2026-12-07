@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import Page from "./Page.jsx";
-import { COMPANY, EMAIL } from "../site.js";
+import { ACCOUNT_DELETION, COMPANY, EMAIL } from "../site.js";
 
 export default function Terms() {
   return (
@@ -11,7 +11,7 @@ export default function Terms() {
       <p className="lede">These terms apply when you create an account or use Rewards Hub, published by {COMPANY}. The <Link to="/privacy">privacy policy</Link> explains the data the app handles.</p>
 
       <h2>The account is yours to close</h2>
-      <p>You must give accurate account information and keep the sign-in to yourself. You can stop using the app at any time. You can delete the account by following the <Link to="/account-deletion">account deletion page</Link>. We may suspend an account that is used to break the law or to disrupt the service.</p>
+      <p>You must give accurate account information and keep the sign-in to yourself. You can stop using the app at any time. You can delete the account by following the <a href={ACCOUNT_DELETION}>Rewards Hub account deletion page</a>. We may suspend an account that is used to break the law or to disrupt the service.</p>
 
       <h2>What Rewards Hub is</h2>
       <p>Rewards Hub is a member app for shop points and stamp cards. Points and stamp cards are shop rewards. They are not a deposit, a wallet, or cash held by {COMPANY}.</p>
