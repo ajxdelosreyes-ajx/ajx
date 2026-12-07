@@ -1,0 +1,383 @@
+:root {
+  --field: #f4f6f8;
+  --paper: #ffffff;
+  --ink: #172033;
+  --muted: #5c6b7a;
+  --line: #d7dee6;
+  --signal: #0f5c73;
+  --signal-deep: #0a3d4d;
+  --wash: #e7f2f5;
+  --danger: #7a332c;
+  --danger-wash: #f8eeec;
+  --display: "Sora", sans-serif;
+  --sans: "Figtree", sans-serif;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--field);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--signal-deep);
+  text-underline-offset: 0.16em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  background: var(--ink);
+  color: white;
+  padding: 0.5rem 0.8rem;
+  z-index: 10;
+}
+
+.skip:focus {
+  top: 1rem;
+}
+
+.site {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.wrap {
+  width: min(1040px, calc(100% - 2.5rem));
+  margin: 0 auto;
+}
+
+.mast {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.mast-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 4.25rem;
+}
+
+.mark {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+}
+
+.mark-name {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.25rem;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.mark-role {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.mast nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+
+.mast nav a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 600;
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+  transition: color 160ms ease;
+}
+
+.mast nav a[aria-current="page"] {
+  color: var(--ink);
+  box-shadow: inset 0 -2px 0 var(--signal);
+}
+
+.home,
+.doc {
+  flex: 1;
+}
+
+.home {
+  padding: 2.75rem 0 4rem;
+}
+
+.place {
+  margin: 0 0 0.45rem;
+  color: var(--signal-deep);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.home h1,
+.doc h1 {
+  font-family: var(--display);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin: 0 0 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.home h1 {
+  font-size: clamp(1.85rem, 3vw, 2.45rem);
+  max-width: 16ch;
+}
+
+.lead,
+.lede {
+  max-width: 42rem;
+  margin: 0;
+  font-size: 1.125rem;
+  color: var(--ink);
+}
+
+.block {
+  margin-top: 2.75rem;
+}
+
+.block h2,
+.doc h2 {
+  font-family: var(--display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.9rem;
+}
+
+.doc h2 {
+  margin-top: 1.8rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+}
+
+.contact {
+  grid-template-columns: 1.4fr 1fr 1fr;
+}
+
+.card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 1.1rem 1.15rem 1.2rem;
+  min-width: 0;
+}
+
+.card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+  font-family: var(--display);
+  font-weight: 600;
+}
+
+.card p,
+.card address {
+  margin: 0;
+  color: var(--ink);
+}
+
+.card address {
+  font-style: normal;
+}
+
+.doc {
+  width: min(42rem, calc(100% - 2.5rem));
+  margin: 0 auto;
+  padding: 2.5rem 0 4rem;
+}
+
+.doc p,
+.doc li {
+  max-width: 65ch;
+}
+
+.doc .lede {
+  margin-bottom: 0.5rem;
+}
+
+code {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.86em;
+  background: var(--wash);
+  padding: 0.05em 0.3em;
+  overflow-wrap: anywhere;
+}
+
+.note {
+  margin-top: 1.25rem;
+  padding: 0.9rem 1rem;
+  background: var(--wash);
+  border-left: 3px solid var(--signal);
+}
+
+.note p {
+  margin: 0;
+}
+
+.warn {
+  background: var(--danger-wash);
+  border-left-color: var(--danger);
+}
+
+ol.steps {
+  padding-left: 1.2rem;
+}
+
+ol.steps li + li {
+  margin-top: 0.5rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.1rem 0 0.4rem;
+}
+
+.card .button {
+  max-width: 100%;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.9rem;
+  background: var(--signal-deep);
+  color: #f7fbfc;
+  text-decoration: none;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  transition: transform 160ms var(--ease-out), background-color 160ms ease;
+}
+
+.button:active {
+  transform: scale(0.97);
+}
+
+.button.quiet {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.foot {
+  background: var(--paper);
+  border-top: 1px solid var(--line);
+  padding: 1.1rem 0 1.35rem;
+}
+
+.foot-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.foot nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+}
+
+.foot a {
+  color: var(--muted);
+  font-weight: 600;
+  text-decoration: none;
+  min-height: 2.75rem;
+  display: inline-flex;
+  align-items: center;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .mast nav a:hover,
+  .foot a:hover {
+    color: var(--ink);
+  }
+
+  .button:hover {
+    background: var(--signal);
+    color: #f7fbfc;
+  }
+
+  .button.quiet:hover {
+    background: var(--paper);
+    border-color: var(--ink);
+    color: var(--ink);
+  }
+}
+
+@media (max-width: 800px) {
+  .mast {
+    position: static;
+  }
+
+  .mast-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 0.85rem 0;
+    gap: 0.15rem;
+  }
+
+  .mast nav {
+    width: 100%;
+  }
+
+  .cards,
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .home {
+    padding-top: 1.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
